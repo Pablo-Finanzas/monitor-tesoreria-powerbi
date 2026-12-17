@@ -63,13 +63,5 @@ Panel interactivo con tres palancas de choque (Tipo de Cambio MXN/USD, Tasa Banx
 
 ---
 
-## Cómo abrir el proyecto
-
-1. Descarga el archivo `Monitor_Tesoreria_Banxico.pbix` desde este repositorio.
-2. Ábrelo en **Power BI Desktop** (versión gratuita).
-3. Navega por las 3 páginas y ajusta los deslizadores en `03 | Simulador de Estrés` para evaluar nuevos escenarios.
-
----
-
 ## Herramientas utilizadas
 `Power BI Desktop` · `Power Query (M)` · `DAX` · `Modelado Dimensional (Esquema de Estrella)` · `SIE Banxico`
