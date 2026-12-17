@@ -63,5 +63,12 @@ Panel interactivo con tres palancas de choque (Tipo de Cambio MXN/USD, Tasa Banx
 
 ---
 
+## Exploración y revisión técnica
+
+* **Versión ejecutiva en PDF:** Puedes consultar o descargar el informe completo de 3 páginas directamente en [`Monitor_Tesoreria_Banxico.pdf`](Monitor_Tesoreria_Banxico.pdf).
+* **Archivo fuente (`.pbix`):** Disponible bajo solicitud para revisiones técnicas del modelo estrella, transformaciones en Power Query y lógica DAX.
+
+---
+
 ## Herramientas utilizadas
 `Power BI Desktop` · `Power Query (M)` · `DAX` · `Modelado Dimensional (Esquema de Estrella)` · `SIE Banxico`
